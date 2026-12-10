@@ -7,7 +7,7 @@
 I enjoy turning ideas into practical software, from backend services to AI-powered applications.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/venkat-bharath-rachamadugu)
-[![Email](https://img.shields.io/badge/Email-Contact-A855F7?style=for-the-badge&logo=gmail&logoColor=white)](mailto:venkatbharathrachamadugu@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact-A855F7?style=for-the-badge&logo=gmail&logoColor=white)](mailto:venkatbharathrachamadu@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-6D28D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VenkatBharath-R)
 
 </div>
@@ -30,7 +30,7 @@ I'm a Software Engineering graduate interested in building reliable backend syst
 
 ![Java](https://img.shields.io/badge/Java-1F1635?style=for-the-badge&logo=openjdk&logoColor=E9D5FF)
 ![Python](https://img.shields.io/badge/Python-1F1635?style=for-the-badge&logo=python&logoColor=C4B5FD)
-![SQL](https://img.shields.io/badge/SQL-1F1635?style=for-the-badge&logo=postgresql&logoColor=D8B4FE)
+![SQL](https://img.shields.io/badge/SQL-1F1635?style=for-the-badge&logoColor=D8B4FE)
 
 **Backend, APIs & Databases**
 
@@ -42,12 +42,12 @@ I'm a Software Engineering graduate interested in building reliable backend syst
 
 **AI, LLMs & Agentic Systems**
 
-![LangChain](https://img.shields.io/badge/LangChain-1F1635?style=for-the-badge&logo=chainlink&logoColor=D8B4FE)
-![LangGraph](https://img.shields.io/badge/LangGraph-1F1635?style=for-the-badge&logo=graphql&logoColor=C4B5FD)
-![LangSmith](https://img.shields.io/badge/LangSmith-1F1635?style=for-the-badge&logo= target&logoColor=E9D5FF)
-![RAG](https://img.shields.io/badge/RAG-1F1635?style=for-the-badge&logo= bookstack&logoColor=D8B4FE)
-![MCP](https://img.shields.io/badge/MCP-1F1635?style=for-the-badge&logo=protocols&logoColor=C4B5FD)
-![FAISS](https://img.shields.io/badge/FAISS-1F1635?style=for-the-badge&logo=meta&logoColor=93C5FD)
+![LangChain](https://img.shields.io/badge/LangChain-1F1635?style=for-the-badge&color=6D28D9)
+![LangGraph](https://img.shields.io/badge/LangGraph-1F1635?style=for-the-badge&color=7C3AED)
+![LangSmith](https://img.shields.io/badge/LangSmith-1F1635?style=for-the-badge&color=8B5CF6)
+![RAG](https://img.shields.io/badge/RAG-1F1635?style=for-the-badge&color=A855F7)
+![MCP](https://img.shields.io/badge/MCP-1F1635?style=for-the-badge&color=9333EA)
+![FAISS](https://img.shields.io/badge/FAISS-1F1635?style=for-the-badge&color=6366F1)
 
 **Tools & Platforms**
 
@@ -104,6 +104,6 @@ I'm a Software Engineering graduate interested in building reliable backend syst
 
 *Always curious. Always building. Always learning.*
 
-[Connect on LinkedIn](https://www.linkedin.com/in/venkat-bharath-rachamadugu) · [Send me an email](mailto:venkatbharathrachamadugu@gmail.com)
+[Connect on LinkedIn](https://www.linkedin.com/in/venkat-bharath-rachamadugu) · [Send me an email](mailto:venkatbharathrachamadu@gmail.com)
 
 </div>
