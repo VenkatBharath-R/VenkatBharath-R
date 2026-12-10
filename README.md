@@ -1,10 +1,12 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" alt="Venkat | Software Engineer and AI/ML Developer" width="100%" />
+<img src="./assets/profile-banner.svg" alt="Venkat Bharath Rajamudugu | Software Engineer and AI/ML Developer" width="100%" />
 
-### Software Engineer · AI/ML Developer · Agentic AI Enthusiast
+# Venkat Bharath Rajamudugu
 
-I work across backend engineering and applied AI, with a focus on building useful applications powered by LLMs, retrieval systems, and agent workflows.
+### Software Engineer · Java & Python Developer · AI/ML Enthusiast
+
+I work across **Java and Python development**, backend engineering, and applied AI. I enjoy building reliable applications, REST APIs, database-backed systems, and AI-powered solutions using modern frameworks and tools.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/venkat-bharath-rachamadugu)
 [![Email](https://img.shields.io/badge/Email-Contact-A855F7?style=for-the-badge&logo=gmail&logoColor=white)](mailto:venkatbharathrachamadugu@gmail.com)
@@ -16,16 +18,36 @@ I work across backend engineering and applied AI, with a focus on building usefu
 
 ## About Me
 
-I'm a Software Engineering graduate from **Vellore Institute of Technology**, with an Integrated M.Tech in Software Engineering.
+I'm **Venkat Bharath Rajamudugu**, a Software Engineering graduate from **Vellore Institute of Technology**, with an Integrated M.Tech in Software Engineering.
 
 - 🎓 Graduated in 2026 
 - 🧪 Research Intern at **IIT Hyderabad**, working on ECG signal preprocessing, deep-learning-based abnormality classification, and Explainable AI.
-- 💻 Interested in backend development, AI application engineering, and intelligent automation.
+- ☕ Interested in Java application development, Python backend engineering, and AI application engineering.
 - 🧠 Exploring LLM integration, RAG pipelines, and Agentic AI systems.
 
 ## 🧰 Technology Stack
 
-**Programming Languages**
+### ☕ Java Development
+
+![Core Java](https://img.shields.io/badge/Core_Java-6D28D9?style=for-the-badge&logo=openjdk&logoColor=white)
+![OOP](https://img.shields.io/badge/OOP-7C3AED?style=for-the-badge)
+![Collections Framework](https://img.shields.io/badge/Collections_Framework-8B5CF6?style=for-the-badge)
+![JDBC](https://img.shields.io/badge/JDBC-A855F7?style=for-the-badge)
+![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![JavaFX](https://img.shields.io/badge/JavaFX-1F1635?style=for-the-badge)
+![Maven](https://img.shields.io/badge/Maven-1F1635?style=for-the-badge&logo=apachemaven&logoColor=FCA5A5)
+
+### 🐍 Python & AI Development
+
+![Python](https://img.shields.io/badge/Python-1F1635?style=for-the-badge&logo=python&logoColor=C4B5FD)
+![FastAPI](https://img.shields.io/badge/FastAPI-1F1635?style=for-the-badge&logo=fastapi&logoColor=5EEAD4)
+![Flask](https://img.shields.io/badge/Flask-1F1635?style=for-the-badge&logo=flask&logoColor=E9D5FF)
+![Streamlit](https://img.shields.io/badge/Streamlit-1F1635?style=for-the-badge&logo=streamlit&logoColor=FDA4AF)
+![LangChain](https://img.shields.io/badge/LangChain-6D28D9?style=for-the-badge)
+![LangGraph](https://img.shields.io/badge/LangGraph-7C3AED?style=for-the-badge)
+![LangSmith](https://img.shields.io/badge/LangSmith-8B5CF6?style=for-the-badge)
+
+### 💻 Programming Languages
 
 ![Python](https://img.shields.io/badge/Python-1F1635?style=for-the-badge&logo=python&logoColor=C4B5FD)
 ![Java](https://img.shields.io/badge/Java-1F1635?style=for-the-badge&logo=openjdk&logoColor=E9D5FF)
