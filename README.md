@@ -14,11 +14,11 @@ I work across backend engineering and applied AI, with a focus on building usefu
 
 ---
 
-## 💜 About Me
+## About Me
 
 I'm a Software Engineering graduate from **Vellore Institute of Technology**, with an Integrated M.Tech in Software Engineering.
 
-- 🎓 Graduated in 2026 with a **CGPA of 8.12/10**
+- 🎓 Graduated in 2026 
 - 🧪 Research Intern at **IIT Hyderabad**, working on ECG signal preprocessing, deep-learning-based abnormality classification, and Explainable AI.
 - 💻 Interested in backend development, AI application engineering, and intelligent automation.
 - 🧠 Exploring LLM integration, RAG pipelines, and Agentic AI systems.
@@ -126,7 +126,7 @@ I'm a Software Engineering graduate from **Vellore Institute of Technology**, wi
 
 <div align="center">
 
-### Thanks for stopping by 💜
+### Thanks for stopping by 
 
 *Always curious. Always building. Always learning.*
 
