@@ -14,7 +14,7 @@ I enjoy turning ideas into practical software, from backend services to AI-power
 
 ---
 
-## 💜 About Me
+##  About Me
 
 I'm a Software Engineering graduate interested in building reliable backend systems and intelligent applications. I enjoy exploring how AI models, tools, and well-designed software come together to solve real problems.
 
