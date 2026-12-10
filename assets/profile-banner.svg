@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="340" viewBox="0 0 1200 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#09051B"/><stop offset="0.55" stop-color="#16092F"/><stop offset="1" stop-color="#2A0C4D"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="80" y1="60" x2="730" y2="275" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E879F9"/><stop offset="0.5" stop-color="#A855F7"/><stop offset="1" stop-color="#6366F1"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(250 0 0 190 1000 170)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A855F7" stop-opacity=".5"/><stop offset="1" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <rect width="1200" height="340" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="24" fill="url(#glow)"/>
+  <path d="M0 268C150 195 230 324 390 252C520 193 590 225 710 170" stroke="#9333EA" stroke-opacity=".38" stroke-width="2"/>
+  <path d="M0 292C160 220 245 343 410 278C545 225 620 252 750 198" stroke="#C084FC" stroke-opacity=".25" stroke-width="1.5"/>
+  <g opacity=".5" stroke="#A855F7" stroke-width="2">
+    <path d="M35 0V44H78V76H130"/><path d="M0 100H48V132H90"/><path d="M700 0V42H750V76"/>
+    <circle cx="78" cy="44" r="4" fill="#C084FC"/><circle cx="130" cy="76" r="4" fill="#C084FC"/><circle cx="48" cy="132" r="4" fill="#C084FC"/>
+  </g>
+  <g transform="translate(875 54)">
+    <circle cx="132" cy="112" r="92" stroke="#A855F7" stroke-opacity=".45" stroke-width="2"/>
+    <circle cx="132" cy="112" r="72" stroke="#C084FC" stroke-opacity=".4" stroke-dasharray="5 8" stroke-width="2"/>
+    <path d="M133 54C112 36 87 55 91 78C67 84 67 119 87 130C80 154 104 174 123 160C135 176 156 168 160 151C184 148 196 122 181 103C194 79 169 54 151 66C147 56 141 53 133 54Z" stroke="url(#accent)" stroke-width="4" fill="#A855F7" fill-opacity=".15"/>
+    <path d="M132 58V159M96 88L122 101L105 127L126 146M165 82L143 99L164 119L142 145" stroke="#E9D5FF" stroke-opacity=".8" stroke-width="2"/>
+    <g fill="#E879F9"><circle cx="132" cy="58" r="5"/><circle cx="96" cy="88" r="4"/><circle cx="165" cy="82" r="4"/><circle cx="105" cy="127" r="4"/><circle cx="164" cy="119" r="4"/><circle cx="126" cy="146" r="4"/></g>
+    <path d="M132 20V0M56 50L38 32M208 50L226 32M132 204V224" stroke="#C084FC" stroke-width="2"/>
+  </g>
+  <g fill="#C084FC" opacity=".65"><circle cx="830" cy="74" r="3"/><circle cx="1080" cy="46" r="3"/><circle cx="1150" cy="246" r="4"/><circle cx="790" cy="250" r="3"/></g>
+  <text x="72" y="118" fill="#F5E9FF" font-family="Segoe UI, Arial, sans-serif" font-size="25" letter-spacing="5">SOFTWARE ENGINEER  •  AI/ML DEVELOPER</text>
+  <text x="68" y="194" fill="white" font-family="Segoe UI, Arial, sans-serif" font-size="68" font-weight="700">VENKAT</text>
+  <rect x="72" y="218" width="360" height="4" rx="2" fill="url(#accent)"/>
+  <text x="72" y="265" fill="#E9D5FF" font-family="Segoe UI, Arial, sans-serif" font-size="25">Building intelligent software with AI</text>
+  <text x="72" y="302" fill="#C4B5FD" font-family="Segoe UI, Arial, sans-serif" font-size="16" letter-spacing="2">JAVA  /  PYTHON  /  AGENTIC AI  /  RAG  /  MCP</text>
+</svg>
