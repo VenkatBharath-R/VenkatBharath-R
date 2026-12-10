@@ -1,6 +1,10 @@
 
 <div align="center">
-
+<div align="center">
+  <img src="./assets/profile-banner.png"
+       width="100%"
+       alt="Venkat AI Developer Banner">
+</div>
 # Hey, I'm Venkat 👋
 
 ### Software Engineer | AI/ML Developer | Agentic AI Enthusiast
