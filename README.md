@@ -117,6 +117,18 @@ I'm a Software Engineering graduate from **Vellore Institute of Technology**, wi
 
 ---
 
+## 🎬 Project Demo Videos
+
+Want to see the projects in action? Browse the demo videos and walkthroughs in the shared Google Drive folder.
+
+<div align="center">
+
+[![Watch Project Demos](https://img.shields.io/badge/▶_Watch_Project_Demos-Open_Google_Drive-8B5CF6?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/1hiPtm4fJtOvQ_yAkPFMFH33rLK53eDZY?usp=drive_link)
+
+</div>
+
+---
+
 ## 📜 Certifications
 
 - Full Stack Development — Imarticus Learning
