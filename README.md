@@ -42,12 +42,12 @@ I'm a Software Engineering graduate interested in building reliable backend syst
 
 **AI, LLMs & Agentic Systems**
 
-![LangChain](https://img.shields.io/badge/LangChain-1F1635?style=for-the-badge&color=6D28D9)
-![LangGraph](https://img.shields.io/badge/LangGraph-1F1635?style=for-the-badge&color=7C3AED)
-![LangSmith](https://img.shields.io/badge/LangSmith-1F1635?style=for-the-badge&color=8B5CF6)
-![RAG](https://img.shields.io/badge/RAG-1F1635?style=for-the-badge&color=A855F7)
-![MCP](https://img.shields.io/badge/MCP-1F1635?style=for-the-badge&color=9333EA)
-![FAISS](https://img.shields.io/badge/FAISS-1F1635?style=for-the-badge&color=6366F1)
+![LangChain](https://img.shields.io/badge/LangChain-6D28D9?style=for-the-badge)
+![LangGraph](https://img.shields.io/badge/LangGraph-7C3AED?style=for-the-badge)
+![LangSmith](https://img.shields.io/badge/LangSmith-8B5CF6?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-A855F7?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-9333EA?style=for-the-badge)
+![FAISS](https://img.shields.io/badge/FAISS-6366F1?style=for-the-badge)
 
 **Tools & Platforms**
 
@@ -63,26 +63,26 @@ I'm a Software Engineering graduate interested in building reliable backend syst
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>✈️ TripMate AI</h3>
-      <p>An AI travel-planning project focused on orchestrating travel tasks through agent workflows.</p>
-      <p><strong>Focus:</strong> Python · LangGraph · LangChain · FastAPI</p>
+      <h3>✈️ <a href="https://github.com/VenkatBharath-R/Trip-Mate-AI-">TripMate AI</a></h3>
+      <p>A multi-agent travel planner that turns natural-language requests into flight suggestions, hotel research, and day-by-day itineraries.</p>
+      <p><strong>Focus:</strong> Python · LangGraph · LangChain · FastAPI · PostgreSQL</p>
     </td>
+    <td width="50%" valign="top">
+      <h3>🧭 <a href="https://github.com/VenkatBharath-R/TripMateAI-MCP-Supervisor-Guardrails-HITL">TripMate AI · MCP Supervisor</a></h3>
+      <p>An agentic AI project exploring MCP, supervisor workflows, guardrails, and human-in-the-loop patterns.</p>
+      <p><strong>Focus:</strong> Agentic AI · MCP · Guardrails · Human-in-the-loop</p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🔎 URL Research Tool</h3>
       <p>An AI research assistant that processes web-page URLs and answers questions using retrieved content.</p>
       <p><strong>Focus:</strong> Python · Streamlit · LangChain · FAISS</p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>🧬 Autoimmune Disease Classification</h3>
       <p>A machine-learning classification project using ensemble methods and feature selection.</p>
       <p><strong>Focus:</strong> Python · Machine Learning · Ensemble Methods</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🤖 Personal Virtual Assistant</h3>
-      <p>An AI-based assistant project focused on helping users interact with useful tasks and capabilities.</p>
-      <p><strong>Focus:</strong> Python · AI · Automation</p>
     </td>
   </tr>
 </table>
