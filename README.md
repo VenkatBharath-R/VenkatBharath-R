@@ -2,7 +2,7 @@
 
 <img src="./assets/profile-banner.svg" alt="Venkat Bharath Rajamudugu | Software Engineer and AI/ML Developer" width="100%" />
 
-# Venkat Bharath Rajamudugu
+# Venkat Bharath Rachamadugu
 
 ### Software Engineer · Java & Python Developer · AI/ML Enthusiast
 
