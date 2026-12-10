@@ -7,7 +7,7 @@
 I enjoy turning ideas into practical software, from backend services to AI-powered applications.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/venkat-bharath-rachamadugu)
-[![Email](https://img.shields.io/badge/Email-Contact-A855F7?style=for-the-badge&logo=gmail&logoColor=white)](mailto:venkatbharathrachamadu@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact-A855F7?style=for-the-badge&logo=gmail&logoColor=white)](mailto:venkatbharathrachamadugu@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-6D28D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VenkatBharath-R)
 
 </div>
@@ -104,6 +104,6 @@ I'm a Software Engineering graduate interested in building reliable backend syst
 
 *Always curious. Always building. Always learning.*
 
-[Connect on LinkedIn](https://www.linkedin.com/in/venkat-bharath-rachamadugu) · [Send me an email](mailto:venkatbharathrachamadu@gmail.com)
+[Connect on LinkedIn](https://www.linkedin.com/in/venkat-bharath-rachamadugu) · [Send me an email](mailto:venkatbharathrachamadugu@gmail.com)
 
 </div>
