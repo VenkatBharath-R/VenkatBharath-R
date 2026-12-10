@@ -11,7 +11,7 @@
 
 Building intelligent applications with Java, Python and modern AI technologies.
 
-[LinkedIn](www.linkedin.com/in/venkat-bharath-rachamadugu) •  • [Email](venkatbharathrachamadugu@gmail.com)
+[LinkedIn](www.linkedin.com/in/venkat-bharath-rachamadugu) [Email](venkatbharathrachamadugu@gmail.com)
 
 </div>
 
