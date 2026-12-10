@@ -11,7 +11,7 @@
 
 Building intelligent applications with Java, Python and modern AI technologies.
 
-[LinkedIn](YOUR_LINKEDIN_URL) • [Portfolio](YOUR_PORTFOLIO_URL) • [Email](YOUR_EMAIL)
+[LinkedIn](www.linkedin.com/in/venkat-bharath-rachamadugu) •  • [Email](venkatbharathrachamadugu@gmail.com)
 
 </div>
 
@@ -60,5 +60,5 @@ An AI travel-planning application exploring LangGraph.
 
 ## 🤝 Connect With Me
 
-[LinkedIn](YOUR_LINKEDIN_URL) | [GitHub](https://github.com/YOUR_USERNAME)
+[LinkedIn](www.linkedin.com/in/venkat-bharath-rachamadugu) | [GitHub](https://github.com/VenkatBharath-R)
 
